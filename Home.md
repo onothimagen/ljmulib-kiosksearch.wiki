@@ -8,7 +8,7 @@ You can trial it for each preset site:
 * Avril: [https://onothimagen.github.io/ljmulib-kiosksearch/?avril](https://onothimagen.github.io/ljmulib-kiosksearch/?avril)
 * Marsh: [https://onothimagen.github.io/ljmulib-kiosksearch/?marsh](https://onothimagen.github.io/ljmulib-kiosksearch/?marsh)
 
-Current version opens the Primo search in a new browser window: script can easily be tweaked to launch in same window - approach depends on features of Kiosk Browser and implementation.
+Current version opens the Primo search in a new browser window: script can easily be tweaked to launch in same window - approach depends on features available in on-site Kiosk Browser.
 
 Possible next developments:
 
