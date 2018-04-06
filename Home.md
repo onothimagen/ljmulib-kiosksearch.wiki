@@ -1,6 +1,4 @@
-# About _ljmulib-kiosksearch_!
-
-This is a POC of a simplified search suitable for kiosk search terminals at library sites. 
+**_ljmulib-kiosksearch_** is a POC of a simplified search suitable for kiosk search terminals at library sites. 
 
 Using this interface, the form preselects a site (based on appending the site name to the URL querystrying), and by default preselects items of type "Book". Beyond this it does not try to reflect the full complexity of Primo advanced search options, which are best left to the default Primo interface. This interface simply manipulates the URL parameters of a standard Primo search, to achieve the same result as if the Location and Resource Type fields were set manually in the default interface.
 
