@@ -1,6 +1,6 @@
-**_ljmulib-kiosksearch_** is a POC of a simplified search suitable for kiosk search terminals at library sites. 
+**_ljmulib-kiosksearch_** demonstrates a super-simplified search, potentially suitable for kiosk search terminals at library sites. 
 
-This interface simply manipulates the URL parameters of a standard Primo search, to achieve the same result as if the Location and Resource Type fields were set manually in the default interface.
+This interface simply manipulates the URL parameters of a standard Primo search, to achieve the same result as if the Location and Resource Type fields were set manually in the default interface forms.
 
 **N.b. deployed code currently broken, needs updating to reflect changes to facets in target Primo**
 
